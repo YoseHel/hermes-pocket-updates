@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package_name": "dev.hermes.pocket",
-  "version_code": 21,
-  "version_name": "0.10.2",
-  "apk_url": "https://github.com/YoseHel/hermes-pocket-updates/releases/download/v0.10.2/Hermes-Pocket-0.10.2.apk",
-  "sha256": "0452a653b3c893991e23c716da100d4834e8812f05587255428411e044bdc593",
-  "size_bytes": 7240365
+  "version_code": 22,
+  "version_name": "0.10.3",
+  "apk_url": "https://github.com/YoseHel/hermes-pocket-updates/releases/download/v0.10.3/Hermes-Pocket-0.10.3.apk",
+  "sha256": "c00e70b05eadab5feb28b869bf50b76d5ee74c82279ef30fec3fd7753393e2c2",
+  "size_bytes": 7248557
 }
